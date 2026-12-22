@@ -18,7 +18,7 @@ A semantic segmentation pipeline built with Hugging Face `transformers` and PyTo
 | **Training Epochs** | 15 |
 | **Optimizer** | AdamW (`lr=6e-5`, `weight_decay=0.01`) |
 | **Loss Function** | Weighted Cross-Entropy + Dice Loss |
-| **Best Val Water IoU** | **0.7486 (74.86%)** (Epoch 13) |
+
 
 ---
 

@@ -1,6 +1,6 @@
 # Water Segmentation using SegFormer
 
-A semantic segmentation pipeline built with Hugging Face `transformers` and PyTorch, fine-tuned on the **Water Segmentation Dataset (`gvclsu/water-segmentation-dataset` / `water_v2`)** to detect and segment water bodies in images.
+A semantic segmentation pipeline built with Hugging Face `transformers` and PyTorch, train on the **Water Segmentation Dataset (`gvclsu/water-segmentation-dataset` / `water_v2`)** to detect and segment water bodies in images.
 
 ---
 
